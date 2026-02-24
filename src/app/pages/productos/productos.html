@@ -1,0 +1,13 @@
+<div class="container">
+  <h2>Lista de Productos</h2>
+
+  <ul *ngIf="productos.length > 0; else sinProductos">
+    <li *ngFor="let producto of productos">
+      {{ producto.nombre }} - ${{ producto.precio }}
+    </li>
+  </ul>
+
+  <ng-template #sinProductos>
+    <p>No hay productos disponibles.</p>
+  </ng-template>
+</div>
